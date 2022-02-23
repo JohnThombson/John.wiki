@@ -3,7 +3,9 @@ Set up a [packing and shipping](https://www.packingserviceinc.com) station in yo
 You'll need boxes, bubble wrap, mailing envelopes, and other shipping supplies to ship packages, as well as a bar code printer, computers, and a credit card reader.
 
 You can also provide additional services like photocopying and laminating. These are items that can be purchased from packaging wholesalers.
+
 ![](https://i.ibb.co/w46qCX0/imgpsh-fullsize-anim.jpg)
+
 ## Choose a Brand
 You can set up a new store, buy a franchise, or buy an existing one. An independent store requires a minimal capital investment.
 
